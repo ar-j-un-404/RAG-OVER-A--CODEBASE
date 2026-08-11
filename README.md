@@ -392,12 +392,6 @@ This project demonstrates:
 - Conversation history
 - Building an AI tool around an existing codebase
 
-## License
-
-No license has been selected for this project yet.
-
-If the project is intended to be distributed or reused publicly, an appropriate open-source license should be selected and a corresponding `LICENSE` file should be added to the repository.
-
 ## Author
 
 Arjun
