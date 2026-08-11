@@ -145,7 +145,7 @@ The following instructions are intended for Windows Command Prompt.
 ### 1. Clone the Repository
 
 ```cmd
-git clone <https://github.com/ar-j-un-404/RAG-OVER-A--CODEBASE.git>
+git clone https://github.com/ar-j-un-404/RAG-OVER-A--CODEBASE.git
 ```
 
 ### 2. Enter the Project Directory
